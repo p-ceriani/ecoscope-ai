@@ -1,0 +1,18 @@
+{
+  "labels": {
+    "sector": "Life science relevance",
+    "local": "Stockholm proximity",
+    "audience": "Audience fit",
+    "innovation": "Innovation engagement",
+    "expertise": "Potential expert contribution",
+    "relationship": "Prior ecosystem connection",
+    "activation": "Public sponsorship / event support signal",
+    "contact": "Contact route quality"
+  },
+  "weights": {
+    "sponsor": {"sector":15,"local":10,"audience":15,"innovation":15,"expertise":5,"relationship":15,"activation":20,"contact":5},
+    "speaker": {"sector":15,"local":10,"audience":15,"innovation":15,"expertise":25,"relationship":10,"activation":0,"contact":10},
+    "partner": {"sector":15,"local":10,"audience":15,"innovation":25,"expertise":10,"relationship":15,"activation":5,"contact":5}
+  },
+  "defaultCampaign": {"title":"Genesis — a life science entrepreneurship programme","audience":"early-stage life science innovators, researchers and aspiring founders","sender":"Paolo Ceriani, Co-Founder & Managing Director, Nucleate Sweden"}
+}

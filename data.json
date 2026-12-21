@@ -1,8 +1,4420 @@
 [
-  {"id":"ki-innovation","name":"KI Innovation / KI Science Park","category":"Innovation hub","region":"Solna, Stockholm","contact_role":"Community or partnership lead","contact_url":"https://www.kiinnovation.se/membership-and-more/","signals":{"sector":5,"ecosystem":5,"speaking":5,"commercial":2},"evidence":[{"id":"KI-1","label":"Collaboration and membership","url":"https://www.kiinnovation.se/membership-and-more/","summary":"KI Science Park offers sponsorship, event hosting, exhibitions and speaking opportunities for the life science community.","supports":["ecosystem","speaking","commercial"]},{"id":"KI-2","label":"Innovation ecosystem","url":"https://karolinskainnovations.ki.se/","summary":"KI Innovation connects research, companies and capital across stages of life science innovation.","supports":["sector","ecosystem"]}],"angle":"Explore a joint founder or research-commercialisation event.","unknown":"Whether there is available budget to sponsor an external event."},
-  {"id":"sting","name":"Sting","category":"Innovation hub","region":"Stockholm","contact_role":"Health Action programme team","contact_url":"https://www.sting.co/about/sting-projects","signals":{"sector":5,"ecosystem":5,"speaking":4,"commercial":2},"evidence":[{"id":"ST-1","label":"Health Action programme","url":"https://www.sting.co/about/sting-projects","summary":"The Health Action initiative helps health and life science startups secure investment and expand internationally in collaboration with KI Innovation and UIC.","supports":["sector","ecosystem"]},{"id":"ST-2","label":"Circle of Life Science","url":"https://www.sting.co/about/sting-projects/circle-of-life-science","summary":"The project connects healthcare, research and startups to advance innovation in Stockholm.","supports":["ecosystem","speaking"]}],"angle":"Invite a programme representative to discuss scaling life science startups.","unknown":"External sponsorship policy and current programme capacity."},
-  {"id":"swedenbio","name":"SwedenBIO","category":"Industry association","region":"Stockholm","contact_role":"Community or events team","contact_url":"https://swedenbio.se/information-in-english/","signals":{"sector":5,"ecosystem":5,"speaking":5,"commercial":3},"evidence":[{"id":"SB-1","label":"Industry association profile","url":"https://swedenbio.se/information-in-english/","summary":"SwedenBIO connects Swedish life science businesses, investors, incubators and other ecosystem stakeholders and organises Nordic Life Science Days.","supports":["sector","ecosystem","speaking"]},{"id":"SB-2","label":"Summit 2026","url":"https://swedenbio.se/kalendarium/swedenbio-summit-2026/","summary":"Its Stockholm summit included industry networking, an award collaboration and an industry report partnership.","supports":["ecosystem","speaking","commercial"]}],"angle":"Explore cross-promotion or an industry ecosystem discussion.","unknown":"Whether SwedenBIO would provide financial rather than in-kind support."},
-  {"id":"industrifonden","name":"Industrifonden","category":"Venture capital","region":"Stockholm","contact_role":"Life Science investment team","contact_url":"https://career.industrifonden.com/jobs/8471830-life-science-investment-professional","signals":{"sector":5,"ecosystem":4,"speaking":3,"commercial":1},"evidence":[{"id":"IF-1","label":"Life Science investment team","url":"https://career.industrifonden.com/jobs/8471830-life-science-investment-professional","summary":"The Stockholm-based team invests in early-stage therapeutics, healthtech and enabling technologies.","supports":["sector","ecosystem"]}],"angle":"Invite an investor to explain seed-stage investment criteria for scientist-founders.","unknown":"Speaking availability and external event sponsorship policy."},
-  {"id":"merck","name":"Merck – Healthcare data sciences","category":"Pharma","region":"Sweden collaboration; location unverified","contact_role":"Data sciences or external innovation team","contact_url":"https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/","signals":{"sector":5,"ecosystem":4,"speaking":3,"commercial":1},"evidence":[{"id":"MK-1","label":"SciLifeLab industry collaboration","url":"https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/","summary":"Merck describes AI/ML drug-discovery collaborations with Stockholm University and interest in additional research partnerships.","supports":["sector","ecosystem"]}],"angle":"Explore a technical speaker session on academic–industry AI collaboration.","unknown":"Local decision-maker, event participation and sponsorship intent."},
-  {"id":"precisium","name":"Precisium AI","category":"Biotech startup","region":"Sweden; Stockholm presence unverified","contact_role":"Founding or scientific leadership","contact_url":"https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/","signals":{"sector":5,"ecosystem":4,"speaking":4,"commercial":1},"evidence":[{"id":"PA-1","label":"SciLifeLab industry collaboration","url":"https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/","summary":"The Swedish biotech describes AI models for drug discovery and seeks research collaborators in computational biology and machine learning.","supports":["sector","ecosystem","speaking"]}],"angle":"Invite a scientist-founder to discuss AI-led drug discovery and commercialisation.","unknown":"Stockholm presence, speaker availability and ability to sponsor."}
+  {
+    "id": "chiesi-nordic",
+    "name": "Chiesi Nordic",
+    "category": "Pharma",
+    "region": "Stockholm / Solna",
+    "scope": "Greater Stockholm",
+    "topic": "translational science and industry perspectives",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.chiesipharma.se/en/contact/",
+    "relationship": "Public: sponsor/supporter, Sweden’s Innovation Edge (2025) and From Nobel to Nasdaq (2026)",
+    "evidence": [
+      {
+        "id": "chiesi-nordic-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.chiesipharma.se/en/contact/",
+        "summary": "Swedish corporate office in Stockholm and rare-disease R&D presence in Solna."
+      },
+      {
+        "id": "chiesi-nordic-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+        "summary": "sponsor/supporter, Sweden’s Innovation Edge (2025) and From Nobel to Nasdaq (2026)"
+      },
+      {
+        "id": "chiesi-nobel",
+        "label": "From Nobel to Nasdaq",
+        "url": "https://www.linkedin.com/posts/nucleatehq_biotech-lifesciences-immunology-activity-7430266950896844800-3TlN",
+        "summary": "Nucleate listed support from Chiesi Nordic and Vectura."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 4,
+      "relationship": 5,
+      "activation": 5,
+      "contact": 5
+    },
+    "angle": "Explore a programme contribution focused on translational science and industry perspectives.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "novartis-sweden",
+    "name": "Novartis Sweden",
+    "category": "Pharma",
+    "region": "Kista",
+    "scope": "Greater Stockholm",
+    "topic": "patient-centred innovation and market access",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.novartis.com/se-se/om-novartis/kontakta-oss",
+    "relationship": "Public: ecosystem connection via Beyond panel; Nucleate sponsorship not publicly verified",
+    "evidence": [
+      {
+        "id": "novartis-sweden-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.novartis.com/se-se/om-novartis",
+        "summary": "Swedish operations in Kista with a focus on developing and commercialising medicines."
+      },
+      {
+        "id": "novartis-sweden-event",
+        "label": "Public event record",
+        "url": "https://se.linkedin.com/posts/novartis-sverige_beyond-vi-beh%C3%B6ver-bli-b%C3%A4ttre-p%C3%A5-att-f%C3%B6rst%C3%A5-activity-7535976821880971264-efIM",
+        "summary": "ecosystem connection via Beyond panel; Nucleate sponsorship not publicly verified"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 4,
+      "relationship": 3,
+      "activation": null,
+      "contact": 5
+    },
+    "angle": "Explore a programme contribution focused on patient-centred innovation and market access.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sartorius",
+    "name": "Sartorius",
+    "category": "Service / tools",
+    "region": "Nordic relevance; Stockholm office not verified",
+    "scope": "Nordic relevance",
+    "topic": "bioprocessing and research-to-manufacturing workflows",
+    "contact_role": "Life science partnerships or marketing lead",
+    "contact_url": "https://www.sartorius.com/en/contact-us/local-contact",
+    "relationship": "Portfolio owner reports prior collaboration; public event verification pending",
+    "evidence": [
+      {
+        "id": "sartorius-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.sartorius.com/en/contact-us/local-contact",
+        "summary": "Official contact directory lists Swedish operations in Malmö and Umeå; no Stockholm office verified."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 1,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": 2,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on bioprocessing and research-to-manufacturing workflows.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "vectura",
+    "name": "Vectura",
+    "category": "Venue / ecosystem",
+    "region": "Stockholm / Hagastaden",
+    "scope": "Greater Stockholm",
+    "topic": "innovation environments and event hosting",
+    "contact_role": "Community or events partnerships team",
+    "contact_url": "https://vectura.se/contact/",
+    "relationship": "Public: venue partner/supporter, Sweden’s Innovation Edge and From Nobel to Nasdaq",
+    "evidence": [
+      {
+        "id": "vectura-1",
+        "label": "Public organisation or directory source",
+        "url": "https://vectura.se/",
+        "summary": "Develops innovation campuses, including Forskaren in Hagastaden."
+      },
+      {
+        "id": "vectura-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_biotech-lifesciences-immunology-activity-7430266950896844800-3TlN",
+        "summary": "venue partner/supporter, Sweden’s Innovation Edge and From Nobel to Nasdaq"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 4,
+      "relationship": 4,
+      "activation": 5,
+      "contact": 5
+    },
+    "angle": "Explore a programme contribution focused on innovation environments and event hosting.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "the-park",
+    "name": "The Park",
+    "category": "Venue / ecosystem",
+    "region": "Hagastaden, Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "community building and event hosting",
+    "contact_role": "Community or events partnerships team",
+    "contact_url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+    "relationship": "Public: venue partner/supporter, Sweden’s Innovation Edge (2025)",
+    "evidence": [
+      {
+        "id": "the-park-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7398617919942893573/",
+        "summary": "Public event coverage identifies The Park as host and event supporter."
+      },
+      {
+        "id": "the-park-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+        "summary": "venue partner/supporter, Sweden’s Innovation Edge (2025)"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 4,
+      "relationship": 4,
+      "activation": 5,
+      "contact": 3
+    },
+    "angle": "Explore a programme contribution focused on community building and event hosting.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "aax-biotech",
+    "name": "AAX Biotech",
+    "category": "Biotech",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "antibody development and building a biotech company",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.aaxbiotech.com/contactus",
+    "relationship": "Public: speaker organisation, Sweden’s Innovation Edge (2025)",
+    "evidence": [
+      {
+        "id": "aax-biotech-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.aaxbiotech.com/contactus",
+        "summary": "Solna company developing next-generation therapeutics with biotech and pharma collaborators."
+      },
+      {
+        "id": "aax-biotech-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+        "summary": "speaker organisation, Sweden’s Innovation Edge (2025)"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 4,
+      "activation": null,
+      "contact": 5
+    },
+    "angle": "Explore a programme contribution focused on antibody development and building a biotech company.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "oxcia",
+    "name": "Oxcia",
+    "category": "Biotech",
+    "region": "Stockholm ecosystem; office to verify",
+    "scope": "Regional lead",
+    "topic": "DNA damage-response research and science-to-startup translation",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://oxcia.com/",
+    "relationship": "Public: speaker organisation, Sweden’s Innovation Edge (2025)",
+    "evidence": [
+      {
+        "id": "oxcia-1",
+        "label": "Public organisation or directory source",
+        "url": "https://oxcia.com/",
+        "summary": "Biotech focused on oxidative DNA damage and DNA damage response."
+      },
+      {
+        "id": "oxcia-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+        "summary": "speaker organisation, Sweden’s Innovation Edge (2025)"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 4,
+      "activation": null,
+      "contact": 3
+    },
+    "angle": "Explore a programme contribution focused on DNA damage-response research and science-to-startup translation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "ey",
+    "name": "EY",
+    "category": "Service / tools",
+    "region": "Stockholm event participation",
+    "scope": "Greater Stockholm",
+    "topic": "life science strategy and commercialisation",
+    "contact_role": "Life science partnerships or marketing lead",
+    "contact_url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+    "relationship": "Public: speaker organisation, Sweden’s Innovation Edge (2025)",
+    "evidence": [
+      {
+        "id": "ey-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+        "summary": "Nucleate event announcement lists an EY client executive as panelist."
+      },
+      {
+        "id": "ey-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_lifescience-innovation-sweden-activity-7394008982102798337-xGwM",
+        "summary": "speaker organisation, Sweden’s Innovation Edge (2025)"
+      }
+    ],
+    "signals": {
+      "sector": 3,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 4,
+      "activation": null,
+      "contact": 3
+    },
+    "angle": "Explore a programme contribution focused on life science strategy and commercialisation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "karolinska-institutet",
+    "name": "Karolinska Institutet",
+    "category": "Academia / research",
+    "region": "Solna / Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "academic spinouts and translational research",
+    "contact_role": "Research group or innovation engagement lead",
+    "contact_url": "https://ki.se/en/collaboration",
+    "relationship": "Public: speaker organisation, Sweden’s Innovation Edge and From Nobel to Nasdaq",
+    "evidence": [
+      {
+        "id": "karolinska-institutet-1",
+        "label": "Public organisation or directory source",
+        "url": "https://ki.se/en/collaboration/industry-collaborations/partner-with-medical-and-life-science-researchers",
+        "summary": "KI describes industry collaboration through its external engagement function."
+      },
+      {
+        "id": "karolinska-institutet-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_biotech-lifesciences-immunology-activity-7430266950896844800-3TlN",
+        "summary": "speaker organisation, Sweden’s Innovation Edge and From Nobel to Nasdaq"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 4,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on academic spinouts and translational research.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "diamyd-medical",
+    "name": "Diamyd Medical",
+    "category": "Biotech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "precision medicine and clinical translation",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.diamyd.com/docs/Contact.aspx",
+    "relationship": "Public: speaker organisation, From Nobel to Nasdaq (2026)",
+    "evidence": [
+      {
+        "id": "diamyd-medical-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.diamyd.com/docs/Contact.aspx",
+        "summary": "Stockholm biotech with a dedicated corporate partnering contact route."
+      },
+      {
+        "id": "diamyd-medical-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_biotech-lifesciences-immunology-activity-7430266950896844800-3TlN",
+        "summary": "speaker organisation, From Nobel to Nasdaq (2026)"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 4,
+      "activation": null,
+      "contact": 5
+    },
+    "angle": "Explore a programme contribution focused on precision medicine and clinical translation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "ki-innovation-ki-science-park",
+    "name": "KI Innovation / KI Science Park",
+    "category": "Innovation agency / hub",
+    "region": "Solna / Hagastaden",
+    "scope": "Greater Stockholm",
+    "topic": "research commercialisation and founder support",
+    "contact_role": "Innovation programme or ecosystem lead",
+    "contact_url": "https://www.kiinnovation.se/membership-and-more/",
+    "relationship": "Public: speaker organisation, From Nobel to Nasdaq (2026)",
+    "evidence": [
+      {
+        "id": "ki-innovation-ki-science-park-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/membership-and-more/",
+        "summary": "Life science community offers events, collaboration and a sponsorship programme for its own activities."
+      },
+      {
+        "id": "ki-innovation-ki-science-park-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_biotech-lifesciences-immunology-activity-7430266950896844800-3TlN",
+        "summary": "speaker organisation, From Nobel to Nasdaq (2026)"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 4,
+      "activation": 3,
+      "contact": 5
+    },
+    "angle": "Explore a programme contribution focused on research commercialisation and founder support.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "life-science-invest",
+    "name": "Life Science Invest",
+    "category": "VC / investor",
+    "region": "Stockholm event participation; office to verify",
+    "scope": "Regional lead",
+    "topic": "angel investing and early biotech financing",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://lifescienceinvest.se/",
+    "relationship": "Public: speaker organisation, From Nobel to Nasdaq (2026)",
+    "evidence": [
+      {
+        "id": "life-science-invest-1",
+        "label": "Public organisation or directory source",
+        "url": "https://lifescienceinvest.se/business-angels/lsi-alpha/magnus-klaesson/",
+        "summary": "Investment network has entrepreneurial and pharmaceutical industry expertise."
+      },
+      {
+        "id": "life-science-invest-event",
+        "label": "Public event record",
+        "url": "https://www.linkedin.com/posts/nucleatehq_biotech-lifesciences-immunology-activity-7430266950896844800-3TlN",
+        "summary": "speaker organisation, From Nobel to Nasdaq (2026)"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 4,
+      "activation": null,
+      "contact": 3
+    },
+    "angle": "Explore a programme contribution focused on angel investing and early biotech financing.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "flemingsberg-science",
+    "name": "Flemingsberg Science",
+    "category": "Innovation agency / hub",
+    "region": "Flemingsberg, Huddinge",
+    "scope": "Greater Stockholm",
+    "topic": "healthcare innovation and academic–industry ecosystem partnerships",
+    "contact_role": "Innovation programme or ecosystem lead",
+    "contact_url": "https://flemingsbergscience.se/en/klustermotor-life-science-flemingsberg/",
+    "relationship": "Public: ecosystem connection via Beyond panel; not a Nucleate sponsorship",
+    "evidence": [
+      {
+        "id": "flemingsberg-science-1",
+        "label": "Public organisation or directory source",
+        "url": "https://flemingsbergscience.se/en/klustermotor-life-science-flemingsberg/",
+        "summary": "Regional cluster initiative supports collaboration between industry, academia and healthcare."
+      },
+      {
+        "id": "flemingsberg-science-event",
+        "label": "Public event record",
+        "url": "https://se.linkedin.com/posts/novartis-sverige_beyond-vi-beh%C3%B6ver-bli-b%C3%A4ttre-p%C3%A5-att-f%C3%B6rst%C3%A5-activity-7535976821880971264-efIM",
+        "summary": "ecosystem connection via Beyond panel; not a Nucleate sponsorship"
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": 3,
+      "activation": null,
+      "contact": 5
+    },
+    "angle": "Explore a programme contribution focused on healthcare innovation and academic–industry ecosystem partnerships.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "abbvie",
+    "name": "AbbVie",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "industry–startup collaboration and drug development",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.abbvie.se/kontakta-oss.html",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "abbvie-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.smileventurehub.com/portfolio-item/axx-biotech/",
+        "summary": "SmiLe identifies AAX Biotech as a winner of AbbVie's Scandinavian startup initiative."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on industry–startup collaboration and drug development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "astrazeneca",
+    "name": "AstraZeneca",
+    "category": "Pharma",
+    "region": "Hagastaden, Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "drug development and research translation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.astrazeneca.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "astrazeneca-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations at Forskaren."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on drug development and research translation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "amgen",
+    "name": "Amgen",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "biologics development and industry careers",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.amgen.se/om-amgen/kontakta-oss",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "amgen-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.amgen.se/om-amgen/kontakta-oss",
+        "summary": "Company lists a Solna office and a media contact route."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biologics development and industry careers.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "roche",
+    "name": "Roche",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "precision medicine and science-to-clinic collaboration",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.roche.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "roche-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Roche's Swedish operations in Stockholm."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on precision medicine and science-to-clinic collaboration.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "pfizer",
+    "name": "Pfizer",
+    "category": "Pharma",
+    "region": "Sollentuna",
+    "scope": "Greater Stockholm",
+    "topic": "clinical development and industry perspectives",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.pfizer.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "pfizer-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists the company's Swedish address in Sollentuna."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on clinical development and industry perspectives.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "gsk",
+    "name": "GSK",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "vaccines, specialty medicines and clinical collaboration",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.gsk.com/en-gb/locations/sweden/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "gsk-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.gsk.com/en-gb/locations/sweden/",
+        "summary": "Solna team works across clinical research, medical collaboration and commercial roles."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on vaccines, specialty medicines and clinical collaboration.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "bristol-myers-squibb",
+    "name": "Bristol Myers Squibb",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "biopharma development and clinical innovation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.bms.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "bristol-myers-squibb-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif identifies a local office in Solna."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biopharma development and clinical innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "bayer",
+    "name": "Bayer",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "pharmaceutical innovation and collaboration",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.bayer.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "bayer-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif identifies a local office in Solna."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on pharmaceutical innovation and collaboration.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "boehringer-ingelheim",
+    "name": "Boehringer Ingelheim",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "pharmaceutical R&D and industry careers",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.boehringer-ingelheim.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "boehringer-ingelheim-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on pharmaceutical R&D and industry careers.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "eli-lilly",
+    "name": "Eli Lilly",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "new medicines and clinical development",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.lilly.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "eli-lilly-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Solna office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on new medicines and clinical development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "gilead-sciences",
+    "name": "Gilead Sciences",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "biopharmaceutical research and impact",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.gilead.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "gilead-sciences-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Solna operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biopharmaceutical research and impact.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "j-j-innovative-medicine",
+    "name": "J&J Innovative Medicine",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "translational medicine and healthcare innovation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.janssen.com/sweden",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "j-j-innovative-medicine-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Solna office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on translational medicine and healthcare innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "msd",
+    "name": "MSD",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "clinical innovation and industry engagement",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.msd.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "msd-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on clinical innovation and industry engagement.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "merck",
+    "name": "Merck",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "AI-led drug discovery and academia–industry collaboration",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.merck.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "merck-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/",
+        "summary": "Merck describes AI drug-discovery research with Stockholm University and interest in further research collaboration."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on AI-led drug discovery and academia–industry collaboration.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sanofi",
+    "name": "Sanofi",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "biopharma development and scientific careers",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.sanofi.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sanofi-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biopharma development and scientific careers.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "takeda",
+    "name": "Takeda",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "patient-focused drug development",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.takeda.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "takeda-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists the Swedish office in Stockholm."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on patient-focused drug development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "biogen",
+    "name": "Biogen",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "neuroscience and biotech translation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.biogen.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "biogen-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on neuroscience and biotech translation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "biomarin",
+    "name": "BioMarin",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "rare-disease drug development",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.biomarin.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "biomarin-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on rare-disease drug development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "alnylam",
+    "name": "Alnylam",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "RNA therapeutics and drug development",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.lif.se/om-lif/medlemmar/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "alnylam-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on RNA therapeutics and drug development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "angelini-pharma",
+    "name": "Angelini Pharma",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "drug development and industry perspectives",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.lif.se/om-lif/medlemmar/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "angelini-pharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on drug development and industry perspectives.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "csl-behring",
+    "name": "CSL Behring",
+    "category": "Pharma",
+    "region": "Danderyd",
+    "scope": "Greater Stockholm",
+    "topic": "biologics and rare-disease therapeutics",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.cslbehring.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "csl-behring-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists local operations in Danderyd."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biologics and rare-disease therapeutics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "eisai",
+    "name": "Eisai",
+    "category": "Pharma",
+    "region": "Danderyd",
+    "scope": "Greater Stockholm",
+    "topic": "translation and pharmaceutical development",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.eisai.eu",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "eisai-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Danderyd office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on translation and pharmaceutical development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "incyte",
+    "name": "Incyte",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "oncology research and commercialisation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.incyte.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "incyte-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on oncology research and commercialisation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "ipsen",
+    "name": "Ipsen",
+    "category": "Pharma",
+    "region": "Kista",
+    "scope": "Greater Stockholm",
+    "topic": "specialty medicine and clinical translation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.ipsennordic.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "ipsen-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists an office in Kista."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on specialty medicine and clinical translation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "kyowa-kirin",
+    "name": "Kyowa Kirin",
+    "category": "Pharma",
+    "region": "Kista",
+    "scope": "Greater Stockholm",
+    "topic": "specialty biopharmaceutical innovation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.lif.se/om-lif/medlemmar/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "kyowa-kirin-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists local operations in Kista."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on specialty biopharmaceutical innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "norgine",
+    "name": "Norgine",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "specialty pharma and industry careers",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.norgine.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "norgine-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on specialty pharma and industry careers.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "octapharma",
+    "name": "Octapharma",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "biologics manufacturing and clinical innovation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.octapharma.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "octapharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biologics manufacturing and clinical innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "orion-pharma",
+    "name": "Orion Pharma",
+    "category": "Pharma",
+    "region": "Danderyd",
+    "scope": "Greater Stockholm",
+    "topic": "Nordic pharmaceutical innovation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.orionpharma.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "orion-pharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists local operations in Danderyd."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on Nordic pharmaceutical innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "otsuka",
+    "name": "Otsuka",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "therapeutic innovation and industry perspectives",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.otsuka.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "otsuka-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Stockholm address."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on therapeutic innovation and industry perspectives.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "pierre-fabre",
+    "name": "Pierre Fabre",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "pharmaceutical innovation and research translation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.pierre-fabre.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "pierre-fabre-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on pharmaceutical innovation and research translation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "santen",
+    "name": "Santen",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "ophthalmology innovation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.santen.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "santen-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Solna location."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on ophthalmology innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "servier",
+    "name": "Servier",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "therapeutic development and industry careers",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.servier.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "servier-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Solna operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on therapeutic development and industry careers.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "ucb",
+    "name": "UCB",
+    "category": "Pharma",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "specialty medicine and industry perspectives",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.ucb.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "ucb-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on specialty medicine and industry perspectives.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "tillotts-pharma",
+    "name": "Tillotts Pharma",
+    "category": "Pharma",
+    "region": "Bromma",
+    "scope": "Greater Stockholm",
+    "topic": "specialty pharma and scientific engagement",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.tillotts.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "tillotts-pharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Bromma operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on specialty pharma and scientific engagement.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sobi",
+    "name": "Sobi",
+    "category": "Pharma",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "rare diseases and biotech translation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.sobi.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sobi-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists local Swedish operations in Solna."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on rare diseases and biotech translation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "moberg-pharma",
+    "name": "Moberg Pharma",
+    "category": "Pharma",
+    "region": "Bromma",
+    "scope": "Greater Stockholm",
+    "topic": "local biotech commercialisation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://www.mobergderma.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "moberg-pharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Bromma operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on local biotech commercialisation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "oncopeptides",
+    "name": "Oncopeptides",
+    "category": "Biotech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "targeted oncology treatments and company building",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://oncopeptides.com/sv/kontakt/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "oncopeptides-1",
+        "label": "Public organisation or directory source",
+        "url": "https://oncopeptides.com/about/",
+        "summary": "Stockholm-headquartered oncology biotech."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on targeted oncology treatments and company building.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "bioarctic",
+    "name": "BioArctic",
+    "category": "Biotech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "antibody therapies and global research partnerships",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.bioarctic.com/about-us/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "bioarctic-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.bioarctic.com/about-us/",
+        "summary": "Research-based biopharma developing treatments for neurodegenerative disorders."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on antibody therapies and global research partnerships.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sigrid-therapeutics",
+    "name": "Sigrid Therapeutics",
+    "category": "Biotech",
+    "region": "Sundbyberg",
+    "scope": "Greater Stockholm",
+    "topic": "metabolic disease prevention and clinical development",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.sigridthx.com/contact",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sigrid-therapeutics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.sigridthx.com/contact",
+        "summary": "Lists Sundbyberg location and collaboration inquiries."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on metabolic disease prevention and clinical development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "attgeno",
+    "name": "Attgeno",
+    "category": "Biotech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "cardiovascular medicine and development milestones",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://attgeno.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "attgeno-1",
+        "label": "Public organisation or directory source",
+        "url": "https://hadeanventures.com/portfolio/",
+        "summary": "Hadean identifies a Stockholm drug development company working on acute cardiovascular conditions."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on cardiovascular medicine and development milestones.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "gesynta-pharma",
+    "name": "Gesynta Pharma",
+    "category": "Biotech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "inflammation therapeutics and financing",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.gesynta.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "gesynta-pharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://hadeanventures.com/news-article-gesynta-pharma-announces-second-closing-of-series-b-now-totaling-sek-347m-healthcap-and-hadean-growth-fund-join-strong-investor-syndicate/",
+        "summary": "Investor news identifies a Stockholm financing round for the biotech."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on inflammation therapeutics and financing.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "medivir",
+    "name": "Medivir",
+    "category": "Biotech",
+    "region": "Stockholm / Huddinge",
+    "scope": "Greater Stockholm",
+    "topic": "oncology research and commercial development",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.medivir.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "medivir-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm and Huddinge contact details."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on oncology research and commercial development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "dilafor",
+    "name": "Dilafor",
+    "category": "Biotech",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "clinical-stage company development",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.dilafor.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "dilafor-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists KI Science Park in Solna."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on clinical-stage company development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "icoat-medical",
+    "name": "iCoat Medical",
+    "category": "Biotech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "translating innovative medical technologies",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.icoatmedical.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "icoat-medical-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on translating innovative medical technologies.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "elekta",
+    "name": "Elekta",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "oncology technology and product commercialisation",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.elekta.com/company/offices/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "elekta-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.elekta.com/company/offices/",
+        "summary": "Head office and legal manufacturer in Stockholm."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on oncology technology and product commercialisation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "raysearch-laboratories",
+    "name": "RaySearch Laboratories",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "radiotherapy software and research-to-product",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.raysearchlabs.com/contact/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "raysearch-laboratories-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.raysearchlabs.com/contact/",
+        "summary": "Stockholm headquarters hosts most of the company's R&D."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on radiotherapy software and research-to-product.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "ascilion",
+    "name": "Ascilion",
+    "category": "Medtech / diagnostics",
+    "region": "Kista",
+    "scope": "Greater Stockholm",
+    "topic": "biomarkers, biosensing and industry–academic collaboration",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.ascilion.com/contact",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "ascilion-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.ascilion.com/contact",
+        "summary": "Kista company describes collaborations with industry, hospitals and universities in molecular diagnostics."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biomarkers, biosensing and industry–academic collaboration.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "symcel",
+    "name": "Symcel",
+    "category": "Medtech / diagnostics",
+    "region": "Solna / Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "cell and microbial testing and scientific product development",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://symcel.com/contact",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "symcel-1",
+        "label": "Public organisation or directory source",
+        "url": "https://symcel.com/contact",
+        "summary": "Stockholm contact page offers research and testing product support."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on cell and microbial testing and scientific product development.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "b-braun",
+    "name": "B. Braun",
+    "category": "Medtech / diagnostics",
+    "region": "Danderyd",
+    "scope": "Greater Stockholm",
+    "topic": "medical technology and healthcare collaboration",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.bbraun.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "b-braun-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists a Danderyd location."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on medical technology and healthcare collaboration.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "bausch-lomb",
+    "name": "Bausch + Lomb",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "vision care and medical technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.bausch.co.uk",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "bausch-lomb-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.lif.se/om-lif/medlemmar/",
+        "summary": "Lif lists Stockholm operations."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on vision care and medical technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sectra-medical",
+    "name": "Sectra Medical",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm office",
+    "scope": "Greater Stockholm",
+    "topic": "medical imaging technology and healthcare digitalisation",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://medical.sectra.com/contact/contact-sectra-sweden/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sectra-medical-1",
+        "label": "Public organisation or directory source",
+        "url": "https://medical.sectra.com/contact/contact-sectra-sweden/",
+        "summary": "Company lists a Swedish medical contact in Stockholm."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 2,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on medical imaging technology and healthcare digitalisation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "tandem-health",
+    "name": "Tandem Health",
+    "category": "Healthtech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "clinical AI, product development and international growth",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://tandemhealth.ai/about/our-story",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "tandem-health-1",
+        "label": "Public organisation or directory source",
+        "url": "https://tandemhealth.ai/about/our-story",
+        "summary": "AI medical assistant company lists a Stockholm office and European healthcare customers."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on clinical AI, product development and international growth.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "neko-health",
+    "name": "Neko Health",
+    "category": "Healthtech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "preventive care, diagnostics and health technology",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://www.nekohealth.com/se/sv/om",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "neko-health-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.nekohealth.com/se/sv/om",
+        "summary": "Describes developing its preventive health devices in Stockholm."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on preventive care, diagnostics and health technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "alex-therapeutics",
+    "name": "Alex Therapeutics",
+    "category": "Healthtech",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "digital therapeutics and AI-enabled mental health",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://hadeanventures.com/portfolio/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "alex-therapeutics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://hadeanventures.com/portfolio/",
+        "summary": "Hadean identifies a Stockholm digital therapeutics business."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 3,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on digital therapeutics and AI-enabled mental health.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "3n-bio",
+    "name": "3N Bio",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "antimicrobial resistance diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.3n-bio.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "3n-bio-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on antimicrobial resistance diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "anacardio",
+    "name": "AnaCardio",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "heart failure therapeutics",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://anacardio.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "anacardio-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on heart failure therapeutics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "analecto",
+    "name": "Analecto",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "precision medicine for chronic infection",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.analecto.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "analecto-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on precision medicine for chronic infection.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "apirays",
+    "name": "ApiRays",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "bacterial infection diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.apirays.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "apirays-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on bacterial infection diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "aplex-bio",
+    "name": "APLEX Bio",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "multiplex biomarker detection",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.aplex.bio",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "aplex-bio-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on multiplex biomarker detection.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "asthmatuner",
+    "name": "AsthmaTuner",
+    "category": "Healthtech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "digital asthma management",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://asthmatuner.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "asthmatuner-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on digital asthma management.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "basic-genomics",
+    "name": "Basic Genomics",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "single-cell nucleic acid analysis",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.basic-genomics.eu",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "basic-genomics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on single-cell nucleic acid analysis.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "brainsafe",
+    "name": "Brainsafe",
+    "category": "Healthtech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "concussion rehabilitation",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://brainsafe.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "brainsafe-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on concussion rehabilitation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "ciprocity",
+    "name": "Ciprocity",
+    "category": "Service / tools",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "microscopy technology",
+    "contact_role": "Life science partnerships or marketing lead",
+    "contact_url": "https://www.ciprocity.bio",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "ciprocity-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on microscopy technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "fenomark-diagnostics",
+    "name": "FenoMark Diagnostics",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "cancer treatment decision diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.fenomarkdiagnostics.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "fenomark-diagnostics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on cancer treatment decision diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "geras-solutions",
+    "name": "Geras Solutions",
+    "category": "Healthtech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "dementia decision support",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://gerassolutions.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "geras-solutions-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on dementia decision support.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "haga-bio",
+    "name": "HAGA.BIO",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "spatial biomarker technologies",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.hagabioscience.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "haga-bio-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on spatial biomarker technologies.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "hepapredict",
+    "name": "HepaPredict",
+    "category": "Service / tools",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "drug metabolism and toxicity research",
+    "contact_role": "Life science partnerships or marketing lead",
+    "contact_url": "https://www.hepapredict.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "hepapredict-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on drug metabolism and toxicity research.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "intelligyn",
+    "name": "Intelligyn",
+    "category": "Healthtech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "AI-based medical imaging support",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://www.intelligyn.ai",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "intelligyn-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on AI-based medical imaging support.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "joincells",
+    "name": "JoinCells",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "stem cell expansion",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.joincells.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "joincells-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on stem cell expansion.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "key2brain",
+    "name": "Key2Brain",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "brain-targeted drug delivery",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.key2brain.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "key2brain-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on brain-targeted drug delivery.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "medify",
+    "name": "Medify",
+    "category": "Healthtech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "clinical professional training",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://medify.life",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "medify-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on clinical professional training.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "microcardix",
+    "name": "Microcardix",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "biopsy technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.microcardix.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "microcardix-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on biopsy technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "moligo-technologies",
+    "name": "Moligo Technologies",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "DNA manufacturing and gene technology",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.moligotechnologies.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "moligo-technologies-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on DNA manufacturing and gene technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "moltic-pharma",
+    "name": "Moltic Pharma",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "neurological drug discovery",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.molticpharma.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "moltic-pharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on neurological drug discovery.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "nexus-epigenomics",
+    "name": "NEXUS Epigenomics",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "epigenomic profiling",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.nexus-epigenomics.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "nexus-epigenomics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on epigenomic profiling.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "northernlight-diagnostics",
+    "name": "NorthernLight Diagnostics",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "antidepressant response diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://northernlightdiagnostics.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "northernlight-diagnostics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on antidepressant response diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "onetwo-analytics",
+    "name": "OneTwo Analytics",
+    "category": "Healthtech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "diabetes decision support",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://onetwo-analytics.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "onetwo-analytics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on diabetes decision support.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "p3s",
+    "name": "P3S",
+    "category": "Healthtech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "patient safety surveillance",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://www.p3s.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "p3s-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on patient safety surveillance.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "seqcure-immunology",
+    "name": "SeqCure Immunology",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "cellular oncology immunotherapy",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.seqcureimmunology.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "seqcure-immunology-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on cellular oncology immunotherapy.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sequrna",
+    "name": "SEQURNA",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "RNA preservation",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.sequrna.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sequrna-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on RNA preservation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "serendo-therapeutics",
+    "name": "Serendo Therapeutics",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "autoimmune precision therapeutics",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://serendotx.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "serendo-therapeutics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on autoimmune precision therapeutics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "stratipath",
+    "name": "StratiPath",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "AI-enabled cancer diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.stratipath.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "stratipath-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on AI-enabled cancer diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "thermaiscan",
+    "name": "Thermaiscan",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "breast cancer technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.thermaiscan.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "thermaiscan-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on breast cancer technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "toxotech",
+    "name": "ToxoTech",
+    "category": "Biotech",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "toxin-derived therapeutics",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.toxotech.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "toxotech-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on toxin-derived therapeutics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "true-dose",
+    "name": "True Dose",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "precision drug monitoring",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.truedose.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "true-dose-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on precision drug monitoring.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "volumeer",
+    "name": "Volumeer",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "blood sample technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.volumeer.se",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "volumeer-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on blood sample technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "zerocyte",
+    "name": "Zerocyte",
+    "category": "Medtech / diagnostics",
+    "region": "KI incubator/alumni; current address to verify",
+    "scope": "Regional lead",
+    "topic": "maternal health technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://www.zerocyte.com",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "zerocyte-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kiinnovation.se/incubator-companies/",
+        "summary": "Listed in KI Innovation's incubator or alumni directory; current company status and location require confirmation."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 4,
+      "relationship": null,
+      "activation": null,
+      "contact": 2
+    },
+    "angle": "Explore a programme contribution focused on maternal health technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "industrifonden",
+    "name": "Industrifonden",
+    "category": "VC / investor",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "early-stage life science investing",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://industrifonden.com/portfolio-category/life-science/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "industrifonden-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrifonden.com/portfolio-category/life-science/",
+        "summary": "Stockholm-based venture fund has a dedicated life science portfolio."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on early-stage life science investing.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "healthcap",
+    "name": "HealthCap",
+    "category": "VC / investor",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "breakthrough therapies and venture investment",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://www.healthcap.eu/contact/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "healthcap-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.healthcap.eu/",
+        "summary": "Life science investor and company builder with Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on breakthrough therapies and venture investment.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "hadean-ventures",
+    "name": "Hadean Ventures",
+    "category": "VC / investor",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "science-led venture capital and fundraising",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://hadeanventures.com/contact/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "hadean-ventures-1",
+        "label": "Public organisation or directory source",
+        "url": "https://hadeanventures.com/contact/",
+        "summary": "Lists a KI Science Park office in Solna."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on science-led venture capital and fundraising.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "eir-ventures",
+    "name": "Eir Ventures",
+    "category": "VC / investor",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "Nordic biotech and early financing",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://eirventures.eu/contact/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "eir-ventures-1",
+        "label": "Public organisation or directory source",
+        "url": "https://eirventures.eu/contact/",
+        "summary": "Venture firm has a Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on Nordic biotech and early financing.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "flerie",
+    "name": "Flerie",
+    "category": "VC / investor",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "biotech investment and company building",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://www.flerie.com/en/about/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "flerie-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.flerie.com/en/about/",
+        "summary": "Stockholm-based biotech and pharmaceutical investor supporting science-led entrepreneurs."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on biotech investment and company building.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "kdventures",
+    "name": "KDventures",
+    "category": "VC / investor",
+    "region": "Solna",
+    "scope": "Greater Stockholm",
+    "topic": "commercial development and life science investment",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://www.kd-ventures.com/en/about-us",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "kdventures-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kd-ventures.com/en/about-us",
+        "summary": "Life science portfolio investor located at KI Science Park."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on commercial development and life science investment.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sciety",
+    "name": "Sciety",
+    "category": "VC / investor",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "Nordic life science and healthtech fundraising",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://sciety.com/about-us/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sciety-1",
+        "label": "Public organisation or directory source",
+        "url": "https://swedenbio.se/en/medlemmar/sciety-ab/",
+        "summary": "Industry association lists a life science and healthtech investor syndicate."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on Nordic life science and healthtech fundraising.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "voima-ventures",
+    "name": "Voima Ventures",
+    "category": "VC / investor",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "deep-tech research spinouts and early investment",
+    "contact_role": "Life science investment or platform team",
+    "contact_url": "https://voimaventures.com/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "voima-ventures-1",
+        "label": "Public organisation or directory source",
+        "url": "https://voimaventures.com/",
+        "summary": "Science-driven deep-tech investor lists Stockholm office."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on deep-tech research spinouts and early investment.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sting",
+    "name": "Sting",
+    "category": "Innovation agency / hub",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "health startup growth and commercialisation",
+    "contact_role": "Innovation programme or ecosystem lead",
+    "contact_url": "https://www.sting.co/about/sting-projects",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sting-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.sting.co/about/sting-projects",
+        "summary": "Health Action supports health and life science companies with collaborations, growth and investment."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on health startup growth and commercialisation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "swedenbio",
+    "name": "SwedenBIO",
+    "category": "Industry association",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "industry networks and life science partnerships",
+    "contact_role": "Community or events team",
+    "contact_url": "https://swedenbio.se/information-in-english/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "swedenbio-1",
+        "label": "Public organisation or directory source",
+        "url": "https://swedenbio.se/kalendarium/swedenbio-summit-2026/",
+        "summary": "Stockholm summit features sector networking and collaborative programmes."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on industry networks and life science partnerships.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "stockholm-science-city",
+    "name": "Stockholm Science City",
+    "category": "Innovation agency / hub",
+    "region": "Stockholm / Hagastaden",
+    "scope": "Greater Stockholm",
+    "topic": "ecosystem development and cross-sector collaboration",
+    "contact_role": "Innovation programme or ecosystem lead",
+    "contact_url": "https://ssci.se/en/life-science-map",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "stockholm-science-city-1",
+        "label": "Public organisation or directory source",
+        "url": "https://ssci.se/vad-vi-gor",
+        "summary": "Promotes Stockholm life science innovation environments, particularly Hagastaden."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on ecosystem development and cross-sector collaboration.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "vinnova",
+    "name": "Vinnova",
+    "category": "Innovation agency / hub",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "public innovation funding and founder education",
+    "contact_role": "Innovation programme or ecosystem lead",
+    "contact_url": "https://www.vinnova.se/en/innovation/life-sciences/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "vinnova-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.vinnova.se/en/about-us/our-mission/",
+        "summary": "Public innovation agency based in Stockholm; funding is governed by formal programmes."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on public innovation funding and founder education.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "kth-innovation",
+    "name": "KTH Innovation",
+    "category": "Innovation agency / hub",
+    "region": "Stockholm",
+    "scope": "Greater Stockholm",
+    "topic": "technology transfer and scientific entrepreneurship",
+    "contact_role": "Innovation programme or ecosystem lead",
+    "contact_url": "https://www.kth.se/en/om/innovation/om",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "kth-innovation-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.kth.se/en/om/innovation/om",
+        "summary": "Supports innovation and entrepreneurship in the Stockholm ecosystem."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on technology transfer and scientific entrepreneurship.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "business-sweden",
+    "name": "Business Sweden",
+    "category": "Innovation agency / hub",
+    "region": "National mandate; Stockholm–Uppsala relevance",
+    "scope": "Nordic relevance",
+    "topic": "international expansion and life science market access",
+    "contact_role": "Innovation programme or ecosystem lead",
+    "contact_url": "https://www.business-sweden.com/campaigns/join-sweden/life-science/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "business-sweden-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.business-sweden.com/campaigns/join-sweden/life-science/",
+        "summary": "Promotes life science investment and international commercial development in Sweden."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 1,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on international expansion and life science market access.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "scilifelab",
+    "name": "SciLifeLab",
+    "category": "Academia / research",
+    "region": "Stockholm regional activities",
+    "scope": "Greater Stockholm",
+    "topic": "data-driven life science and academia–industry research",
+    "contact_role": "Research group or innovation engagement lead",
+    "contact_url": "https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "scilifelab-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/",
+        "summary": "Public platform identifies industry–academia research collaboration opportunities."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 5,
+      "audience": 4,
+      "innovation": 5,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on data-driven life science and academia–industry research.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "precisium-ai",
+    "name": "Precisium AI",
+    "category": "Biotech",
+    "region": "Sweden; Stockholm location unverified",
+    "scope": "Regional lead",
+    "topic": "AI-driven drug discovery and spatial omics",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "precisium-ai-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.scilifelab.se/data-driven/ddls-research-school/industry-collaboration/",
+        "summary": "Listed as a Swedish biotech seeking research collaborations in AI and computational biology."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 4,
+      "innovation": 4,
+      "expertise": 5,
+      "relationship": null,
+      "activation": null,
+      "contact": 4
+    },
+    "angle": "Explore a programme contribution focused on AI-driven drug discovery and spatial omics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "abbott-medical-sweden",
+    "name": "Abbott Medical Sweden",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "medical devices",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "abbott-medical-sweden-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on medical devices.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "abbott-rapid-diagnostics",
+    "name": "Abbott Rapid Diagnostics",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "rapid diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "abbott-rapid-diagnostics-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on rapid diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "bactiguard",
+    "name": "Bactiguard",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "infection prevention",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "bactiguard-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on infection prevention.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "baxter-medical",
+    "name": "Baxter Medical",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "healthcare technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "baxter-medical-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on healthcare technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "becton-dickinson-sweden",
+    "name": "Becton Dickinson Sweden",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "medical technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "becton-dickinson-sweden-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on medical technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "beckman-coulter",
+    "name": "Beckman Coulter",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "diagnostic and laboratory workflows",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "beckman-coulter-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on diagnostic and laboratory workflows.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "bio-rad-laboratories",
+    "name": "Bio-Rad Laboratories",
+    "category": "Service / tools",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "research and diagnostic tools",
+    "contact_role": "Life science partnerships or marketing lead",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "bio-rad-laboratories-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on research and diagnostic tools.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "a3p-biomedical",
+    "name": "A3P Biomedical",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "biomarker diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "a3p-biomedical-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on biomarker diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "abera-bioscience",
+    "name": "Abera Bioscience",
+    "category": "Biotech",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "biotechnology",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "abera-bioscience-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on biotechnology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "alvotech-sweden",
+    "name": "Alvotech Sweden",
+    "category": "Biotech",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "biopharmaceutical innovation",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "alvotech-sweden-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on biopharmaceutical innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "asker-healthcare",
+    "name": "Asker Healthcare",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "healthcare supply and devices",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "asker-healthcare-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on healthcare supply and devices.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "atlas-antibodies",
+    "name": "Atlas Antibodies",
+    "category": "Service / tools",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "antibody tools",
+    "contact_role": "Life science partnerships or marketing lead",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "atlas-antibodies-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on antibody tools.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "attana",
+    "name": "Attana",
+    "category": "Service / tools",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "biosensor research tools",
+    "contact_role": "Life science partnerships or marketing lead",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "attana-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on biosensor research tools.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "addlife",
+    "name": "AddLife",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "life science technology",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "addlife-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on life science technology.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "aventera-antibodies",
+    "name": "Aventera Antibodies",
+    "category": "Biotech",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "antibody research",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "aventera-antibodies-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on antibody research.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "atrogi",
+    "name": "Atrogi",
+    "category": "Biotech",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "therapeutic innovation",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "atrogi-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on therapeutic innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "arocell",
+    "name": "AroCell",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "diagnostics",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "arocell-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on diagnostics.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "avia-pharma",
+    "name": "Avia Pharma",
+    "category": "Pharma",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "pharmaceutical commercialisation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "avia-pharma-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on pharmaceutical commercialisation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "avanos-medical",
+    "name": "Avanos Medical",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "medical devices",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "avanos-medical-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on medical devices.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "ascensia-diabetes-care",
+    "name": "Ascensia Diabetes Care",
+    "category": "Medtech / diagnostics",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "diabetes monitoring",
+    "contact_role": "Clinical, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "ascensia-diabetes-care-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on diabetes monitoring.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "bcb-medical",
+    "name": "BCB Medical",
+    "category": "Healthtech",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "health data",
+    "contact_role": "Founder, product or partnerships leadership",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "bcb-medical-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on health data.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "beone-medicines-sweden",
+    "name": "BeOne Medicines Sweden",
+    "category": "Pharma",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "oncology innovation",
+    "contact_role": "External partnerships, medical education or corporate affairs",
+    "contact_url": "https://industrymap.ssci.se/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "beone-medicines-sweden-1",
+        "label": "Public organisation or directory source",
+        "url": "https://industrymap.ssci.se/",
+        "summary": "Name appears in the Stockholm–Uppsala life science map; proposed sector and focus are discovery annotations, requiring verification."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on oncology innovation.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "sprint-bioscience",
+    "name": "Sprint Bioscience",
+    "category": "Biotech",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "drug discovery",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://sprintbioscience.com/en/",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "sprint-bioscience-1",
+        "label": "Public organisation or directory source",
+        "url": "https://sprintbioscience.com/en/",
+        "summary": "Company describes its work on drug candidates for cancer treatment."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on drug discovery.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  },
+  {
+    "id": "anocca",
+    "name": "Anocca",
+    "category": "Biotech",
+    "region": "Stockholm–Uppsala regional lead; city to verify",
+    "scope": "Regional lead",
+    "topic": "cell therapy",
+    "contact_role": "Scientific or business development leadership",
+    "contact_url": "https://www.anocca.com/company/about",
+    "relationship": "No public Nucleate record identified",
+    "evidence": [
+      {
+        "id": "anocca-1",
+        "label": "Public organisation or directory source",
+        "url": "https://www.anocca.com/company/about",
+        "summary": "Company describes its T-cell therapy technology and development operations in Sweden."
+      }
+    ],
+    "signals": {
+      "sector": 5,
+      "local": 2,
+      "audience": 3,
+      "innovation": 1,
+      "expertise": 3,
+      "relationship": null,
+      "activation": null,
+      "contact": 1
+    },
+    "angle": "Explore a programme contribution focused on cell therapy.",
+    "unknown": "Confirm the relevant contact, current availability and permitted collaboration format; no sponsorship budget or willingness is established."
+  }
 ]
